@@ -50,6 +50,8 @@ flowchart LR
 
 See [memory design](docs/memory-design.md), [retrieval pipeline](docs/retrieval-pipeline.md),
 [evaluation and metrics](docs/evaluation.md), and the [sample multi-session transcript](examples/sample-session.md).
+The [enterprise context engineering architecture review](docs/enterprise-context-architecture-review.md)
+is a separate production-design assessment for a multi-team consulting research assistant.
 
 ## Validate
 
